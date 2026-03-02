@@ -168,12 +168,7 @@ Setiap halaman CRUD memiliki tombol:
 
 Aplikasi ini dibuat untuk kebutuhan internal Universitas Nurul Jadid.
 
-## Kontak & Support
+## Demo 
+https://redita-sulis-cahyati.infinityfreeapp.com/pages/index.php
 
-Untuk pertanyaan atau laporan bug, silakan hubungi tim IT Universitas Nurul Jadid.
 
----
-
-**Versi**: 1.0  
-**Tanggal**: 2025  
-**Developer**: IT Development Team
